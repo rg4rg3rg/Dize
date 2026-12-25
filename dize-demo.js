@@ -14,7 +14,7 @@
         const span = document.createElement('span');
         span.className = 'demo-word' + (i === words.length - 1 ? ' last-word' : '');
         span.style.setProperty('--word-delay', (i * 85) + 'ms');
-        span.textContent = word;
+        span.textContent = word + (i < words.length - 1 ? ' ' : '');
         return span;
       }));
     }
