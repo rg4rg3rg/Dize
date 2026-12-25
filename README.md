@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="dize-mark.svg" width="112" alt="Dize logosu" />
+<img src="favicon.svg" width="112" alt="Dize logosu" />
 
 # Dize
 
@@ -38,20 +38,20 @@ Spotify, Apple Music, YouTube Music, Tidal ve Windows medya oturumunu sunan tara
 
 ## 🚀 Yayın durumu
 
-> **Dize yakında yayınlanacak.** Windows sürümü ve proje kaynakları hazır olduğunda bu depodan paylaşılacak.
+> **Dize kaynak kodları burada paylaşılıyor.** Windows uygulamasına [Dize sitesinden](https://rg4rg3rg.github.io/Dize/) ulaşabilirsin.
 
 Planlanan yayın içeriği
 
-- [ ] Windows için çalıştırılabilir uygulama
-- [ ] Kaynak kod arşivi
-- [ ] Kurulum ve kullanım rehberi
+- [x] Windows için çalıştırılabilir uygulama
+- [x] Kaynak kodlar
+- [x] Kurulum ve kullanım rehberi
 - [ ] Sürüm notları
 
 Yayın duyuruları için depoyu yıldızlayabilir ve **Releases** bölümünü takip edebilirsin.
 
 ## 🛠️ Geliştiriciler için
 
-Kaynak kodlar yayımlandığında Windows üzerinde Python ve Microsoft Edge WebView2 Runtime ile çalıştırılabilir.
+Windows üzerinde Python ve Microsoft Edge WebView2 Runtime ile çalıştırılabilir.
 
 ```powershell
 python -m venv .venv
@@ -71,11 +71,11 @@ Taşınabilir uygulama oluşturmak için
 
 ## 📜 Lisans ve katkılar
 
-Dize, [Lyrify](https://github.com/azan-wasty/Lyrify) temel alınarak geliştirilmiştir. Orijinal projenin MIT lisansı ve atıfları korunmaktadır. Ayrıntılar [LICENSE](LICENSE) dosyasındadır. Uygulama simgeleri ilgili marka sahiplerine aittir.
+Dize, [Lyrify](https://github.com/azan-wasty/Lyrify) temel alınarak geliştirilmiştir. Dize geliştiricisi [halilbozkurt.t](https://www.instagram.com/halilbozkurt.t/) aynı zamanda Lyrify projesine katkıda bulunmaktadır. Orijinal projenin MIT lisansı ve atıfları korunmaktadır. Ayrıntılar [LICENSE](LICENSE) dosyasındadır. Uygulama simgeleri ilgili marka sahiplerine aittir.
 
 <div align="center">
 
-**Dize** · Yakında GitHub’da
+**Dize** · [Web sitesi](https://rg4rg3rg.github.io/Dize/)
 
 [![Instagram](https://img.shields.io/badge/Instagram_halilbozkurt.t-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/halilbozkurt.t/)
 
