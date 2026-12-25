@@ -1,10 +1,15 @@
 {
   "intro": "Dize, şarkı sözlerini müziğin akışıyla buluşturan animasyonlu masaüstü deneyimi.",
   "instagram": "halilbozkurt.t",
-  "downloadUrl": "https://github.com/rg4rg3rg/Dize/releases/download/v1.0.1/Dize.exe",
+  "downloadUrl": "https://github.com/rg4rg3rg/Dize/releases/download/v1.0.2/Dize-Setup-1.0.2.exe",
   "theme": "aurora",
   "demoEnabled": true,
   "demoInterval": 3200,
-  "demoLines": ["Her ritimde yeni bir dize.", "Kelimeler ışıkla buluşur.", "Bir an, bir ses, bir hikâye.", "Müzik akar, sözler parlar."],
+  "demoLines": [
+    "Her ritimde yeni bir dize.",
+    "Kelimeler ışıkla buluşur.",
+    "Bir an, bir ses, bir hikâye.",
+    "Müzik akar, sözler parlar."
+  ],
   "showFeatures": true
 }
