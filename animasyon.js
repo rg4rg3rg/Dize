@@ -119,3 +119,13 @@ function setupDemo() {
   }).observe(holder);
   sync();
 }
+
+const scenes = document.querySelectorAll('[data-shot]');
+for (const button of scenes) {
+  button.onclick = () => {
+    for (const item of scenes) item.setAttribute('aria-pressed', String(item === button));
+    el('preview').src = el('shot-link').href = 'eclipse401/' + button.dataset.shot;
+    el('preview').alt = 'Dize Lyrics · ' + button.textContent;
+    el('shot-note').textContent = button.dataset.note;
+  };
+}

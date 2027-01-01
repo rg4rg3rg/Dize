@@ -8,7 +8,7 @@
 
 Windows için animasyonlu, senkronize şarkı sözleri deneyimi.
 
-![Yakında](https://img.shields.io/badge/YAKINDA-8B5CF6?style=for-the-badge)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Ücretsiz-0D9488?style=for-the-badge)](https://apps.microsoft.com/detail/9NLTQQ6PWB7L)
 ![Windows](https://img.shields.io/badge/Windows_10_%2F_11-171717?style=for-the-badge&logo=windows&logoColor=white)
 ![Türkçe](https://img.shields.io/badge/T%C3%BCrk%C3%A7e_Destek-0D9488?style=for-the-badge)
 
@@ -36,18 +36,13 @@ Dize, dinlediğin şarkının sözlerini masaüstüne taşıyan bir Windows uygu
 
 Spotify, Apple Music, YouTube Music, Tidal ve Windows medya oturumunu sunan tarayıcılardaki oynatmalarla kullanılabilir. Sözlerin bulunması şarkıya ve çevrimiçi söz sağlayıcılarına bağlıdır. Kelime zamanlaması mevcut değilse Dize bunu tahmin eder.
 
-## 🚀 Yayın durumu
+## 🚀 Dize Lyrics • Eclipse Edition
 
-> **Dize kaynak kodları burada paylaşılıyor.** Windows uygulamasına [Dize sitesinden](https://rg4rg3rg.github.io/Dize/) ulaşabilirsin.
+[Microsoft Store’dan ücretsiz indir](https://apps.microsoft.com/detail/9NLTQQ6PWB7L) · [Galeriyi ve tanıtım filmini aç](https://rg4rg3rg.github.io/Dize/#galeri)
 
-Planlanan yayın içeriği
+Windows 10 (2004 ve sonrası) veya Windows 11 x64 için. 36 söz stilini deneyebilir, Klip Stüdyosu’nda dikey MP4 hazırlayabilirsin. Uygulama güncellemelerini Microsoft Store yönetir.
 
-- [x] Windows için çalıştırılabilir uygulama
-- [x] Kaynak kodlar
-- [x] Kurulum ve kullanım rehberi
-- [ ] Sürüm notları
-
-Yayın duyuruları için depoyu yıldızlayabilir ve **Releases** bölümünü takip edebilirsin.
+![Dize 4.0.1 Söz Stüdyosu](eclipse401/01-Studio.png)
 
 ## 🛠️ Geliştiriciler için
 
